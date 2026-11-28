@@ -1,6 +1,6 @@
 # Christmas Tree v17.6 🎄
 
-Grand Luxury Tree v17.6.5 —— 单文件 3D 粒子圣诞树（Three.js + MediaPipe Hands）。
+Grand Luxury Tree v17.6.5 粉色爱心版 —— 单文件 3D 粒子圣诞树（Three.js + MediaPipe Hands）。粒子已改为粉色爱心 + 粉色珠光球，灯光与顶部装饰同步改为粉色系。
 
 在线访问：https://cjw-nb.github.io/christmas-tree-v17.6/
 
